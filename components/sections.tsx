@@ -7,6 +7,7 @@ import { Use, WaButton, Ph, CupIllustration, IngrIcon, UseCaseIcon, BizIcon } fr
 import { Logo, Seal } from "./brand";
 import { HeroVisual, HeroVideo, StationLink, Counter } from "./client";
 import LeadForm from "./LeadForm";
+import Bottle3dFrame from "./Bottle3dFrame";
 
 /* ---------- 2. HERO ---------- */
 function HeroMedia() {
@@ -258,7 +259,7 @@ export function Bottle3d() {
         <h2 id="b3d-title" className="rv">{t.title}</h2>
         <p className="lead rv">{t.lead}</p>
         <div className="b3d-frame rv">
-          <iframe src={SITE.bottle3d} title="Interactive 3D Taazu bottle" loading="lazy" />
+          <Bottle3dFrame src={SITE.bottle3d} poster={hasPublic(SITE.bottle3dPoster) ? SITE.bottle3dPoster : ""} cta={t.start} />
         </div>
         <a className="btn btn-outline mt-6" href={SITE.bottle3d} target="_blank" rel="noopener">{t.open}</a>
       </div>

@@ -185,6 +185,7 @@ export const SITE = {
 
   // ---------- 3D BOTTLE (public/bottle-3d.html, Taazu app repo ke brand-kit se). Khaali "" = section chhup jaayega ----------
   bottle3d: "/bottle-3d.html",
+  bottle3dPoster: "/images/hero-duo.jpg", // 3D khulne se pehle yeh photo dikhti hai
 
   // ---------- REELS (public/video mein). Hatana ho to list khaali [] kar do ----------
   reels: [
@@ -322,7 +323,7 @@ export const TEXT = {
     title: "Chalo, baat karte hain.",
     lead: "Planning an event, running a gym or turf, or feeding a canteen? Tell us a little and we'll plan it with you.",
   },
-  bottle3d: { eyebrow: "3D bottle", title: "Ghuma ke dekho.", lead: "Drag to turn the 250 ml bottle. Switch between Classic and Jeera, or see both together.", open: "Open full screen" },
+  bottle3d: { eyebrow: "3D bottle", title: "Ghuma ke dekho.", lead: "Drag to turn the 250 ml bottle. Switch between Classic and Jeera, or see both together.", start: "Ghuma ke dekho", open: "Open full screen" },
   reels: { eyebrow: "Reels", title: "Dekho, phir piyo.", lead: "Two 30-second reels from Taazu. Sound on." },
   final: { line1: "Garmi tez hai.", stationBtn: "Book a Station", tag: "#TaazuRaho" },
   footer: {
